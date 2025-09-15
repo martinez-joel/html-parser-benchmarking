@@ -5,6 +5,8 @@ This project provides a simple and extensible framework for benchmarking the per
 The initial setup compares:
 - [**parse5**](https://github.com/inikulin/parse5)
 - [**node-html-parser**](https://www.npmjs.com/package/node-html-parser)
+- [**html5parser**](https://www.npmjs.com/package/html5parser)
+- [**htmlparser2**](https://www.npmjs.com/package/htmlparser2)
 
 ## 🚀 Getting Started
 
